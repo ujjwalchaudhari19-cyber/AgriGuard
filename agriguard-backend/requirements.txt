@@ -1,0 +1,19 @@
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+
+Flask>=3.0,<4
+Flask-CORS>=4.0,<7
+# Pillow 11.3+ provides Python 3.14 wheels; keeping this range avoids a
+# source build on the project's current interpreter.
+Pillow>=11.3
+torch
+torchvision
+opencv-python-headless
+requests
+timm>=1.0.0
+huggingface_hub>=0.20.0
+safetensors>=0.4.0
+# 1.18.0 has no Python 3.14 wheel; 1.24.1 is the compatible CPU runtime.
+onnxruntime==1.24.1
+
+ultralytics>=8.3

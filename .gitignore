@@ -1,0 +1,35 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Model checkpoints & cache
+*.pth
+*.pt
+*.safetensors
+*.bin
+*.onnx
+.cache/
+huggingface/
+
+# Logs
+*.log
+predictions.log
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+# Local secrets
+.env
+.env.*
+!.env.example
