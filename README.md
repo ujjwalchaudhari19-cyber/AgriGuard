@@ -36,6 +36,10 @@ flowchart TD
 
 The leaf photo is processed locally in memory and is **not** sent to Groq. Preparing a Groq report sends the two leading model labels and confidence scores, agreement/uncertainty, and photo-quality flags. The app does not save new prediction logs. Sharing a PDF through another service is initiated by the user.
 
+## Training deliverables
+
+The [deliverables folder](deliverables/) contains the provided training logs, metrics chart, confusion matrices, and an inference configuration for reference. The archive and model weights are not included. The archived checkpoints have different file hashes from those used by the current app, so the relationship between these metrics and the deployed models has not been verified. The archived inference configuration is not loaded by the app.
+
 ## Local setup
 
 ### Requirements
